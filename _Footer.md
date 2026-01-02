@@ -1,1 +1,1 @@
-![alt](https://pin.it/2SdbPoTaZ)
+tüm düsmanlara🙄
